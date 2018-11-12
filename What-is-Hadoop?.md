@@ -22,6 +22,8 @@ Here's what makes it especially useful:
 * MapReduce can then process the data where it is located. 
 * Hadoop ‘s target is to run on clusters of the order of 10,000-nodes.
 
+![mr](https://user-images.githubusercontent.com/20734777/48350524-80d56700-e6ad-11e8-86c0-2f06f0cdc96b.jpg)
+
 
 
 
