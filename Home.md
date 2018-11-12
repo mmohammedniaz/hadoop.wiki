@@ -10,7 +10,7 @@
 * Single Problem divided in to parts- each part by each machine.
 
 ### Google Paper on Distributed Computing
-
+![hadoop-history](https://user-images.githubusercontent.com/20734777/48349870-7f0aa400-e6ab-11e8-9590-4445e51c24fb.jpg)
 
 
 
