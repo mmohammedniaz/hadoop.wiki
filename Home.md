@@ -9,6 +9,8 @@
 * Mutiple computers – run as a single system.
 * Single Problem divided in to parts- each part by each machine.
 
+![](https://user-images.githubusercontent.com/20734777/48349558-91d0a900-e6aa-11e8-9fed-3c05afb0dcc2.jpg)
+
 
 
 
